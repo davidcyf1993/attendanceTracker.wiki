@@ -1,1 +1,1 @@
-Welcome to the attendanceTracker wiki!
+1
