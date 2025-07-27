@@ -6,7 +6,7 @@ b. Click create branch link
 <img width="1265" height="800" alt="image" src="https://github.com/user-attachments/assets/41eae6de-9568-4f1a-90d0-bd474b20b444" />
 
 
-3. Create branch locally
+3. Create branch with checkout locally
 <img width="484" height="421" alt="image" src="https://github.com/user-attachments/assets/74a4fede-ea73-4e26-82d2-d6de12e2e894" />
 
 
